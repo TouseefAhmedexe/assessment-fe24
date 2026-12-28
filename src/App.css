@@ -219,3 +219,84 @@
 .btn-add:hover {
   background: #eff6ff;
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.skill-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  cursor: pointer;
+  padding: 8px 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.skill-checkbox:has(input:checked) {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.skill-checkbox input[type="checkbox"] {
+  accent-color: #2563eb;
+}
+
+.custom-skill-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.custom-skill-row input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #c0c0c0;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.custom-skill-row input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.custom-skill-row .btn-add {
+  margin-bottom: 0;
+}
+
+.custom-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  background: #eff6ff;
+  border: 1px solid #2563eb;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  color: #2563eb;
+}
+
+.skill-tag button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}

@@ -3,6 +3,7 @@ import Stepper from './components/Stepper.jsx'
 import PersonalInfo from './steps/PersonalInfo.jsx'
 import Education from './steps/Education.jsx'
 import Employment from './steps/Employment.jsx'
+import Skills from './steps/Skills.jsx'
 import './App.css'
 
 const STEPS = ['Personal', 'Education', 'Employment', 'Skills', 'Documents', 'Review']
@@ -29,6 +30,9 @@ function App() {
     }
     if (currentStep === 2) {
       return <Employment data={formData} onNext={handleNext} onBack={handleBack} />
+    }
+    if (currentStep === 3) {
+      return <Skills data={formData} onNext={handleNext} onBack={handleBack} />
     }
     return <p>Step {currentStep + 1}: {STEPS[currentStep]}</p>
   }
