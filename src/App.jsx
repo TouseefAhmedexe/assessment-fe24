@@ -4,6 +4,7 @@ import PersonalInfo from './steps/PersonalInfo.jsx'
 import Education from './steps/Education.jsx'
 import Employment from './steps/Employment.jsx'
 import Skills from './steps/Skills.jsx'
+import Documents from './steps/Documents.jsx'
 import './App.css'
 
 const STEPS = ['Personal', 'Education', 'Employment', 'Skills', 'Documents', 'Review']
@@ -33,6 +34,9 @@ function App() {
     }
     if (currentStep === 3) {
       return <Skills data={formData} onNext={handleNext} onBack={handleBack} />
+    }
+    if (currentStep === 4) {
+      return <Documents data={formData} onNext={handleNext} onBack={handleBack} />
     }
     return <p>Step {currentStep + 1}: {STEPS[currentStep]}</p>
   }

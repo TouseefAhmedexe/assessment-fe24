@@ -300,3 +300,28 @@
   padding: 0;
   cursor: pointer;
 }
+
+.upload-note {
+  font-size: 0.82rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.required-mark {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.field input[type="file"] {
+  padding: 6px 0;
+  border: none;
+  font-size: 0.88rem;
+  color: #333;
+}
+
+.file-selected {
+  font-size: 0.8rem;
+  color: #16a34a;
+  margin-top: -12px;
+  margin-bottom: 14px;
+}
