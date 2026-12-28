@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Stepper from './components/Stepper.jsx'
 import PersonalInfo from './steps/PersonalInfo.jsx'
 import Education from './steps/Education.jsx'
+import Employment from './steps/Employment.jsx'
 import './App.css'
 
 const STEPS = ['Personal', 'Education', 'Employment', 'Skills', 'Documents', 'Review']
@@ -25,6 +26,9 @@ function App() {
     }
     if (currentStep === 1) {
       return <Education data={formData} onNext={handleNext} onBack={handleBack} />
+    }
+    if (currentStep === 2) {
+      return <Employment data={formData} onNext={handleNext} onBack={handleBack} />
     }
     return <p>Step {currentStep + 1}: {STEPS[currentStep]}</p>
   }
