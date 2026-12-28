@@ -325,3 +325,89 @@
   margin-top: -12px;
   margin-bottom: 14px;
 }
+
+.review-section {
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 16px;
+}
+
+.review-section h3 {
+  font-size: 0.95rem;
+  color: #2563eb;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.review-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  padding: 5px 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.review-label {
+  color: #666;
+  min-width: 140px;
+}
+
+.review-value {
+  color: #1a1a1a;
+  font-weight: 500;
+  text-align: right;
+}
+
+.review-sub-entry {
+  border-left: 3px solid #e0e0e0;
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+
+.review-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.review-empty {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.submission-result {
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.result-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin: 0 auto 16px;
+}
+
+.submission-result.success .result-icon {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.submission-result.error-result .result-icon {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.submission-result h2 {
+  margin-bottom: 10px;
+}
+
+.submission-result p {
+  color: #555;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}

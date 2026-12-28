@@ -5,6 +5,7 @@ import Education from './steps/Education.jsx'
 import Employment from './steps/Employment.jsx'
 import Skills from './steps/Skills.jsx'
 import Documents from './steps/Documents.jsx'
+import Review from './steps/Review.jsx'
 import './App.css'
 
 const STEPS = ['Personal', 'Education', 'Employment', 'Skills', 'Documents', 'Review']
@@ -20,6 +21,11 @@ function App() {
 
   function handleBack() {
     setCurrentStep((prev) => prev - 1)
+  }
+
+  function handleReset() {
+    setFormData({})
+    setCurrentStep(0)
   }
 
   function renderStep() {
@@ -38,7 +44,10 @@ function App() {
     if (currentStep === 4) {
       return <Documents data={formData} onNext={handleNext} onBack={handleBack} />
     }
-    return <p>Step {currentStep + 1}: {STEPS[currentStep]}</p>
+    if (currentStep === 5) {
+      return <Review data={formData} onBack={handleBack} onReset={handleReset} />
+    }
+    return null
   }
 
   return (
