@@ -1,4 +1,4 @@
-# FE24 - Advanced Employee Onboarding Form.
+# FE24 - Advanced Employee Onboarding Form
 
 ## Task
 
